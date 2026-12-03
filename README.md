@@ -20,7 +20,7 @@
 >
 > Independent, portable memory that preserves the working point, decisions, open questions, change history, and sources across different AIs and chats.
 
-[Start reading](#-in-60-seconds) · [Quick Start](#-quick-start) · [Structure](#-memory-structure) · [Status](#-current-status) · [Documents](#-documents)
+[Start reading](#-in-60-seconds) · [Quick Start](#-quick-start) · [Structure](#-memory-structure) · [Status](#-current-status) · [Documents](#-documents) · [📓 Activity journal](JOURNAL.md)
 
 ---
 
