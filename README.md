@@ -154,6 +154,11 @@ The order of reading, keeping the current task, and safe writing is maintained i
 
 ---
 
+## 🧠 Architecture
+
+- [Architecture Index](docs/architecture/README.md)
+- [2026-12-15 — Модуль наблюдения сути: чего не хватает LLM](docs/architecture/2026-12-15-llm-observer-essence-module.md)
+
 ## 📚 Documents
 
 > 🌐 Most documents are in Russian 🇷🇺. See [`DOCS_LANGUAGES.md`](DOCS_LANGUAGES.md) for the language of each key document.
